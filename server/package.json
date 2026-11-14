@@ -13,18 +13,18 @@
     "db:migrate": "drizzle-kit migrate"
   },
   "dependencies": {
-    "@colyseus/core": "^0.15.0",
-    "@colyseus/ws-transport": "^0.15.0",
+    "@colyseus/core": "^0.15.57",
+    "@colyseus/ws-transport": "^0.15.3",
     "@pantheons/engine": "workspace:*",
-    "drizzle-orm": "^0.36.0",
-    "express": "^4.21.0",
-    "pg": "^8.13.0"
+    "drizzle-orm": "^0.45.4",
+    "express": "^4.22.3",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^22.20.0",
-    "@types/pg": "^8.11.0",
-    "drizzle-kit": "^0.28.0",
-    "typescript": "^5.6.3"
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.20.5",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.28.1",
+    "typescript": "^5.9.3"
   }
 }
